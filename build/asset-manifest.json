@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/profile-card/static/css/main.f2f799f0.css",
+    "main.js": "/profile-card/static/js/main.7fe7f8d0.js",
+    "index.html": "/profile-card/index.html",
+    "main.f2f799f0.css.map": "/profile-card/static/css/main.f2f799f0.css.map",
+    "main.7fe7f8d0.js.map": "/profile-card/static/js/main.7fe7f8d0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f2f799f0.css",
+    "static/js/main.7fe7f8d0.js"
+  ]
+}
